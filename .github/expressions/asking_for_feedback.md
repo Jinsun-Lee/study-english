@@ -1,3 +1,8 @@
+---
+tag: 피드백, 시제, 표현질문
+description: 피드백을 요청하거나 표현을 물어볼 때 쓰는 표현
+---
+
 시제에 대한 피드백을 주세요 
 ```
 Please give me feedback on the tense of my sentence. 
