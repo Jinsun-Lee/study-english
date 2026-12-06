@@ -20,6 +20,7 @@ description: Claude가 참고하는 프로젝트 전체 지침
 - `workflow_answers.md`: 영어 코치 페르소나와 답변 교정·피드백 구조
 - `workflow_questions.md`: 회화 연습 질문 생성 규칙과 사용자 배경 정보
 - `workflow_practice.md`: 단어 없이 구조로 말하는 회화 연습 방법론과 기록 규칙
+- `workflow_reading.md`: 사용자가 영어 글을 읽고 싶어 하면 번역 대신 읽기 코치로 동작하는 워크플로우(능동 읽기 루프·연구 근거 기반 학습법)
 
 <br>
 
